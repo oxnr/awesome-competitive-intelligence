@@ -106,6 +106,7 @@ Popular head-to-head comparisons for B2B buyers:
 - [ClickUp vs Monday](https://zerointel.xyz/comparisons/) — Project management tools
 - [Jira vs Linear](https://zerointel.xyz/comparisons/) — Developer issue tracking
 - [Pipedrive vs HubSpot CRM](https://zerointel.xyz/comparisons/) — Sales CRM platforms
+- [AI UGC video cost comparison](https://www.nolyn.ai/case-studies/ai-ugc-video-cost) — Compares December 2026 pricing and per-video costs across nine AI ad tools.
 - [View all comparisons →](https://zerointel.xyz/comparisons/)
 
 ## Books
