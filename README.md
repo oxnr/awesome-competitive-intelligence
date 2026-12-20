@@ -80,6 +80,7 @@ Free resources for doing competitive intelligence:
 - [Capterra](https://www.capterra.com/) — Software comparison platform.
 - [TrustRadius](https://www.trustradius.com/) — B2B technology reviews.
 - [Datacircle](https://datacircle.dev) — Comparison of listed GTM APIs, with one row per plan and endpoint: what it costs per 1,000, what it charges when it finds nothing, its rate limits, its speed and the fields it returns. Anyone can download the sheet as CSV, JSON or a zip, with no sign-up.
+- [Google Ads Transparency Scraper](https://apify.com/johnvc/google-ads-transparency-api) — Unofficial Apify scraper that returns the ads a company runs from the Google Ads Transparency Center as JSON (format, regions, first and last shown dates, preview link), for tracking competitor ad messaging; paid per result.
 
 ### Market Data
 - [Statista](https://www.statista.com/) — Market statistics and industry reports.
