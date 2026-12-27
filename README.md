@@ -82,6 +82,7 @@ Free resources for doing competitive intelligence:
 - [Datacircle](https://datacircle.dev) — Comparison of listed GTM APIs, with one row per plan and endpoint: what it costs per 1,000, what it charges when it finds nothing, its rate limits, its speed and the fields it returns. Anyone can download the sheet as CSV, JSON or a zip, with no sign-up.
 
 ### Market Data
+- [UpvotePulse](https://upvotepulse.com/) — Read-only public Reddit data API, managed keyword/subreddit monitors (private Atom 1.0, Slack/Discord/Telegram, HMAC webhooks), and hosted MCP for competitive and brand mention research. Unaffiliated with Reddit, Inc.
 - [Statista](https://www.statista.com/) — Market statistics and industry reports.
 - [IBISWorld](https://www.ibisworld.com/) — Industry market research reports.
 - [Gartner](https://www.gartner.com/) — Technology research and Magic Quadrants.
