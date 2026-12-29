@@ -34,6 +34,7 @@
 - [Screpy](https://screpy.com/) — Technical SEO audits, rank tracking, and competitor comparison for website visibility.
 - [BuiltWith](https://builtwith.com/) — Technology stack lookup for any website.
 - [Vaneform](https://vaneform.com/) — Free website traffic checker for estimated monthly visits, trends, top countries and traffic sources, plus category leaderboards.
+- [PageFacet](https://pagefacet.dev/) — Multi-page site dossiers, desktop/mobile screenshots, clean Markdown, ComputedDesign tokens, and DNS/TLS reachability checks for auditing competitor sites.
 
 ### Open Source
 - [Wappalyzer](https://github.com/wappalyzer/wappalyzer) — Technology profiler for websites.
