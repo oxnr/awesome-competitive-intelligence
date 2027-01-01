@@ -22,6 +22,7 @@
 - [AdMapix](https://www.admapix.com/) — AI ad creative intelligence for researching competitor advertising and market signals across mobile games, apps, and ecommerce.
 - [FalcoScan](https://falcoscan.com/) — AI market intelligence with product rankings, competitor tracking and sourced information on shutdowns and acquisitions.
 - [Adspy](https://www.adspy.sh) — MCP server for researching competitors' public Meta, Google, TikTok and Pinterest ads and organic social posts from Claude, ChatGPT or Codex, with counts and dates (no spend or ROAS).
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-oxnr&utm_medium=github&utm_campaign=staila) — Asks ChatGPT, Gemini and Claude five buyer questions about your category and shows which competitors they name. Free, needs a work email.
 
 ### Traditional Tools
 
