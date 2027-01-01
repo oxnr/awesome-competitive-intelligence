@@ -87,6 +87,7 @@ Free resources for doing competitive intelligence:
 - [Statista](https://www.statista.com/) — Market statistics and industry reports.
 - [IBISWorld](https://www.ibisworld.com/) — Industry market research reports.
 - [Gartner](https://www.gartner.com/) — Technology research and Magic Quadrants.
+- [SocialScrape](https://socialscrape.dev) — API and MCP server for tracking competitors on social media: their posts and comments on 29 platforms, and the ads they are running, as JSON; 100 free credits, then paid.
 
 ### Job Postings (Competitive Signal)
 Track competitor hiring patterns to predict product roadmap and expansion:
