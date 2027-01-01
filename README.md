@@ -34,6 +34,7 @@
 - [Screpy](https://screpy.com/) — Technical SEO audits, rank tracking, and competitor comparison for website visibility.
 - [BuiltWith](https://builtwith.com/) — Technology stack lookup for any website.
 - [Vaneform](https://vaneform.com/) — Free website traffic checker for estimated monthly visits, trends, top countries and traffic sources, plus category leaderboards.
+- [Google Ads Transparency Scraper](https://apify.com/johnvc/google-ads-transparency-api) — Unofficial Apify scraper that returns the ads a company runs from the Google Ads Transparency Center as JSON (format, regions, first and last shown dates, preview link), for tracking competitor ad messaging; paid per result.
 
 ### Open Source
 - [Wappalyzer](https://github.com/wappalyzer/wappalyzer) — Technology profiler for websites.
